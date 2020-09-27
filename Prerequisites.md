@@ -17,7 +17,12 @@ Download it here: https://classic.yarnpkg.com/en/docs/install
 ### SASS for React
 You can install this with the following command
 ```bash
-C:\Users\Your Name>npm install node-sass
+npm install node-sass
+```
+
+### React Router
+```bash
+yarn add react-router-dom
 ```
 
 # You will need to know
