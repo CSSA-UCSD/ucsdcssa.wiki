@@ -19,6 +19,11 @@ Commit Changes
 git commit -m "commit message"
 ```
 
+Push Changes
+```
+git push origin master
+```
+
 Deploying new changes to the website
 ```
 npm run deploy
