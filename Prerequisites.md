@@ -8,22 +8,15 @@ But other popular text editors include:
 * Sublime
 * Vim
 
+### Git
+Download it here: https://git-scm.com/download/win
+
 ### NodeJS
 Download it here: https://nodejs.org/en/
 
 ### Yarn
 Download it here: https://classic.yarnpkg.com/en/docs/install
 
-### SASS for React
-You can install this with the following command
-```bash
-npm install node-sass
-```
-
-### React Router
-```bash
-yarn add react-router-dom
-```
 
 # You will need to know
 * HTML
