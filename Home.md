@@ -28,3 +28,7 @@ Deploying new changes to the website
 ```
 npm run deploy
 ```
+
+
+# Editing Content
+All content edits will be in the `src/components/data` file.
