@@ -32,3 +32,10 @@ npm run deploy
 
 # Editing Content
 All content edits will be in the `src/components/data` file.
+
+# Security Alerts
+Normally due to version updates
+
+1. `yarn add <name of package>`
+2. delete `package-lock.json`
+3. `npm install`
