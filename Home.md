@@ -1,6 +1,8 @@
 Welcome to the ucsdcssa wiki!
 
-Table Of Contents
+# Table Of Contents
+* [Editing Events](https://github.com/CSSA-UCSD/ucsdcssa/wiki/Editing-Events)
+<hr>
 
 # Basics
 
