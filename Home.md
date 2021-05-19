@@ -36,7 +36,11 @@ npm run deploy
 All content edits will be in the `src/components/data` file.
 
 # Security Alerts
-Normally due to version updates
+If you run into security bot alerts:
+1. `npm audit`
+2. `npm audit fix`
+
+OR
 
 1. `yarn add <name of package>`
 2. delete `package-lock.json`
