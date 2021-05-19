@@ -2,6 +2,7 @@ Welcome to the ucsdcssa wiki!
 
 # Table Of Contents
 * [Editing Events](https://github.com/CSSA-UCSD/ucsdcssa/wiki/Editing-Events)
+* [Security Alerts](https://github.com/CSSA-UCSD/ucsdcssa/wiki/Security-Alerts)
 <hr>
 
 # Basics
@@ -34,14 +35,3 @@ npm run deploy
 
 # Editing Content
 All content edits will be in the `src/components/data` file.
-
-# Security Alerts
-If you run into security bot alerts:
-1. `npm audit`
-2. `npm audit fix`
-
-OR
-
-1. `yarn add <name of package>`
-2. delete `package-lock.json`
-3. `npm install`
